@@ -1,0 +1,10 @@
+CREATE PROCEDURE sp_UyeListele
+AS
+SELECT *
+FROM UYE;
+GO
+EXEC sp_UyeListele;
+
+
+
+
